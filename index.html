@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f2">
+  <meta name="description" content="听见海上人家：从歌声、日常与传承实践走近汕尾渔歌。">
+  <title>听见海上人家｜汕尾渔歌数字听读</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#top" aria-label="听见海上人家，回到封面"><span class="wordmark-title">听见海上人家</span><span class="wordmark-subtitle">汕尾渔歌 · 数字听读</span></a>
+      <button class="menu-button" id="menuButton" type="button" aria-controls="mainNav" aria-expanded="false">目录</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航"><a class="active" href="#listen">演出导览</a><a href="#catalog">条目浏览</a><a href="#relations">关系索引</a><a href="#practice">实践故事</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cover" id="top" aria-labelledby="pageTitle"><div class="cover-inner"><p class="cover-kicker">汕尾渔歌 · 声音与传承</p><h1 id="pageTitle">听见海上人家</h1><p class="cover-lede">海上人家的劳动、待客与情意，留在歌声里，也走上今天的舞台和课堂。</p><a class="cover-action" href="#listen">浏览演出 <span aria-hidden="true">↓</span></a></div></section>
+
+    <section class="listen-section" id="listen" aria-labelledby="listenTitle">
+      <div class="listen-heading"><div><p class="section-kicker">WATCH / EXPLORE / TRACE</p><h2 id="listenTitle">演出导览</h2></div></div>
+      <div class="listen-layout">
+        <aside class="listen-picker" aria-label="选择演出或曲目"><h3>三段演出 <span>03</span></h3><div id="listenChoices"></div></aside>
+        <div class="listen-reading">
+          <div class="listen-titlebar"><div><p id="listenCategory" class="section-kicker"></p><h3 id="listenSongTitle"></h3><p id="listenVersion" class="listen-version"></p></div><span id="listenStatus" class="listen-status"></span></div>
+          <div id="listenPlayer" class="listen-player"></div>
+          <div class="listen-player-source"><span id="listenPublisher"></span><a id="listenExternal" target="_blank" rel="noopener noreferrer">到发布页观看 ↗</a></div>
+          <div class="reading-toolbar"><h4>公开展示说明</h4></div>
+          <div class="public-note">本页不转载演出视频、视频画面或字幕全文。可通过上方入口访问原发布页；本地课程提交版另附完整听读材料。</div>
+        </div>
+        <aside class="listen-evidence" aria-label="当前演出的简介与来源"><h3>内容简介</h3><div id="listenIntro" class="evidence-copy"></div><div class="evidence-separator"></div><h3>当代思考</h3><div id="listenReview" class="evidence-copy"></div><div class="evidence-separator"></div><h3>演出资料</h3><dl id="listenFacts"></dl><div class="evidence-separator"></div><h3>原发布页</h3><div id="listenSources"></div></aside>
+      </div>
+    </section>
+
+    <section class="catalog-tools" id="catalog" aria-label="检索工具"><div class="catalog-tools-inner"><label class="search-box" for="searchInput"><span class="search-label">检索条目</span><input id="searchInput" type="search" placeholder="曲名、人物、语言、题材或来源" autocomplete="off"><span class="search-shortcut" aria-hidden="true">Ctrl K</span></label><div class="tool-actions"><label class="sort-control" for="sortSelect"><span>排序</span><select id="sortSelect"><option value="default">默认顺序</option><option value="title">按名称</option><option value="type">按类型</option></select></label><button class="clear-button" id="clearButton" type="button">清除检索</button></div></div></section>
+
+    <section class="stats-bar" aria-label="收录概况"><div><strong id="statItems">0</strong><span>当前条目</span></div><div><strong id="statSongs">12</strong><span>官方档案曲名示例</span></div><div><strong>3</strong><span>演出原帖入口</span></div></section>
+
+    <section class="catalog-layout" aria-label="条目目录与详情">
+      <aside class="filter-panel" aria-label="筛选条目"><div class="panel-heading"><span>浏览范围</span><span class="panel-count" id="filterCount">全部</span></div><div class="filter-group" role="list"><button class="filter-option active" type="button" data-type="all"><span>全部条目</span><b>—</b></button><button class="filter-option" type="button" data-type="song"><span>曲目线索</span><b>12</b></button><button class="filter-option" type="button" data-type="media"><span>公开媒体</span><b>4</b></button><button class="filter-option" type="button" data-type="language"><span>语言与术语</span><b>2</b></button><button class="filter-option" type="button" data-type="person"><span>人物与传承</span><b>1</b></button><button class="filter-option" type="button" data-type="context"><span>政策与传播</span><b>3</b></button></div><div class="filter-divider"></div><div class="panel-heading"><span>资料状态</span><span class="panel-count">可追溯</span></div><div class="status-list"><label><input type="checkbox" value="官方档案" data-status-filter checked><span class="status-dot verified"></span>官方 / 政府资料</label><label><input type="checkbox" value="公开媒体" data-status-filter checked><span class="status-dot media"></span>公开媒体入口</label><label><input type="checkbox" value="来源描述" data-status-filter checked><span class="status-dot described"></span>来源描述</label><label><input type="checkbox" value="待核" data-status-filter checked><span class="status-dot pending"></span>待核字段</label></div></aside>
+
+      <section class="results-panel" aria-labelledby="resultsTitle"><div class="results-header"><div><p class="section-kicker">CATALOG / RECORDS</p><h2 id="resultsTitle">曲目与资料条目</h2></div><div class="results-meta"><span id="resultCount">0 条</span><span class="view-label">列表视图</span></div></div><div class="result-columns" aria-hidden="true"><span>名称</span><span>类型</span><span>主题 / 关联</span><span>状态</span></div><div class="entry-list" id="entryList" aria-live="polite"></div><div class="empty-results" id="emptyResults" hidden><strong>没有找到匹配条目</strong><span>试试曲名、人物、语言名称或来源平台。</span></div></section>
+
+      <aside class="detail-panel" id="detailPanel" aria-labelledby="detailTitle"><div class="detail-topline"><span>当前条目</span><button class="detail-close" id="detailClose" type="button" aria-label="关闭条目详情">×</button></div><div id="detailContent"></div></aside>
+    </section>
+
+    <section class="relations-section page-section" id="relations" aria-labelledby="relationsTitle"><div class="section-headline"><div><p class="section-kicker">RELATIONS / INDEX</p><h2 id="relationsTitle">从项目进入关联资料</h2></div><p>项目、语言、题材与传承活动之间的联系，均有可回看的资料出处。</p></div><div class="relation-table"><div class="relation-row relation-head"><span>起点</span><span>关系</span><span>关联条目</span><span>依据</span></div><div class="relation-row"><strong>渔歌（汕尾渔歌）</strong><span class="relation-arrow">属于</span><strong>传统音乐</strong><a href="https://www.ihchina.cn/project_details/12795.html" target="_blank" rel="noopener noreferrer">[1] 项目档案 ↗</a></div><div class="relation-row"><strong>渔歌（汕尾渔歌）</strong><span class="relation-arrow">曲目示例</span><strong>《纺线歌》《月令歌》等</strong><a href="https://www.ihchina.cn/project_details/12795.html" target="_blank" rel="noopener noreferrer">[1] 题材与曲名 ↗</a></div><div class="relation-row"><strong>瓯船话</strong><span class="relation-arrow">地方语言资料归入</span><strong>海陆丰福佬话</strong><a href="https://www.shanwei.gov.cn/shanwei/swsq/swfm/rkmzyy/content/post_1280967.html" target="_blank" rel="noopener noreferrer">[10] 人口语言 ↗</a></div><div class="relation-row"><strong>汕尾渔歌</strong><span class="relation-arrow">传承实践</span><strong>采录教学 / 青年再创作</strong><a href="#practice">实践故事 ↗</a></div></div></section>
+
+    <section class="practice-section page-section" id="practice" aria-labelledby="practiceTitle">
+      <div class="section-headline"><div><p class="section-kicker">PEOPLE / PRACTICE</p><h2 id="practiceTitle">渔歌如何继续传下去</h2></div><p>演出之外，采录、教唱与青年创作也在延续这门传统音乐。</p></div>
+      <div class="practice-list">
+        <article class="practice-story">
+          <div class="practice-index"><span>01 / 采录与教唱</span><strong>2009<span>起</span></strong></div>
+          <div class="practice-main"><h3>苏益加：从录下歌声，到把歌带进课堂</h3><p>2009年，苏益加参与《汕尾渔歌集》的采集和录制。汕尾日报的报道还记录了她带领新港渔歌队开展社区演出、渔歌进校园，以及自2014年起深入学校音乐课堂教授渔歌的经历。</p><p>文字记录和录音能留下唱法，课堂中的教唱则让下一代有机会接续开口。这里呈现的是报道所述的实践路径，并不把某一次活动推成所有学校的普遍情况。</p></div>
+          <div class="practice-source"><span>资料出处</span><strong>汕尾日报 / 汕尾市政府转载</strong><small>2025-05-10</small><a href="https://www.shanwei.gov.cn/shanwei/zwgk/jcxx/zwdt/rdgz/content/post_1145960.html" target="_blank" rel="noopener noreferrer">阅读人物报道 ↗</a></div>
+        </article>
+        <article class="practice-story">
+          <div class="practice-index"><span>02 / 青年实践</span><strong>2026</strong></div>
+          <div class="practice-main"><h3>粤港澳青年：从学唱到新表达</h3><p>中国侨网转载的报道记录了青年团队走访传承人、参与学唱、举办非遗公益集市和研学课堂的过程。在线下体验之外，团队还制作了AI动画《疍汐》、英文科普短视频和纪实短片。</p><p>从见到传承人、听懂唱词，到决定用哪种媒介讲述，创意不是替代歌声，而是为不同受众增加认识渔歌的入口。这些作品属于报道中的青年团队，不是本站制作。</p></div>
+          <div class="practice-source"><span>资料出处</span><strong>中国新闻网 / 中国侨网转载</strong><small>2026-09-07</small><a href="https://www.chinaqw.com/hwjy/2026/09-07/411062.shtml" target="_blank" rel="noopener noreferrer">阅读实践报道 ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer"><div><strong>听见海上人家</strong><span>汕尾渔歌数字听读 · 公开展示版</span><small>封面为 AI 生成的创作示意，非历史影像；演出视频请从原发布页观看。</small></div><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
