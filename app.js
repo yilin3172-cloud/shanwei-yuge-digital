@@ -12,8 +12,8 @@ const items = [
   { id: 'month-song', type: 'song', title: '《月令歌》', subtitle: '官方档案曲名示例', theme: '民俗风情', status: '官方档案', statusClass: 'verified', summary: '档案列举的民俗风情题材曲目。具体节令内容需依据唱词版本解释。', source: '中国非物质文化遗产网 · 项目档案', sourceUrl: 'https://www.ihchina.cn/project_details/12795.html' },
   { id: 'vegetable-song', type: 'song', title: '《吃菜歌》', subtitle: '官方档案曲名示例', theme: '民俗风情', status: '官方档案', statusClass: 'verified', summary: '档案列举的民俗风情题材曲目。当前只有曲名与题材线索。', source: '中国非物质文化遗产网 · 项目档案', sourceUrl: 'https://www.ihchina.cn/project_details/12795.html' },
   { id: 'bili-video', type: 'media', title: '广东印记 · 汕尾渔歌专题', subtitle: 'B站 / 背景资料', theme: '传播观察', status: '公开媒体', statusClass: 'media', summary: '用于了解项目来历、语言、曲调和生活场景。观众从片头听到的旋律仍需单独核对曲名。', source: 'B站 · 广东印记', sourceUrl: 'https://www.bilibili.com/video/BV16Z421z7aP/' },
-  { id: 'huanhuan-video', type: 'media', title: '《欢欢喜喜来汕尾》演出', subtitle: '广东卫视 / 抖音发布', theme: '当代改编', status: '公开媒体', statusClass: 'media', summary: '曾佩欣演唱的当代融合演出，不能直接当作传统唱段的标准版本。视频请到原发布页观看。', source: '抖音 · 广东卫视', sourceUrl: 'https://v.douyin.com/E1XUPAY7OeA/' },
-  { id: 'douge-video', type: 'media', title: '《斗歌》演出', subtitle: '汕之旅国旅 / 抖音发布', theme: '对唱 / 问答', status: '公开媒体', statusClass: 'media', summary: '以问答交替展开的渔歌表演。视频请到原发布页观看，具体方言字词仍需结合原演出核对。', source: '抖音 · 汕之旅国旅', sourceUrl: 'https://v.douyin.com/wSrK5jVFufU/' },
+  { id: 'huanhuan-video', type: 'media', title: '《欢欢喜喜来汕尾》演出', subtitle: '广东卫视 / 抖音发布', theme: '当代改编', status: '公开媒体', statusClass: 'media', summary: '曾佩欣演唱的当代融合演出，不能直接当作传统唱段的标准版本。可在上方演出导览播放或访问原发布页。', source: '抖音 · 广东卫视', sourceUrl: 'https://v.douyin.com/E1XUPAY7OeA/' },
+  { id: 'douge-video', type: 'media', title: '《斗歌》演出', subtitle: '汕之旅国旅 / 抖音发布', theme: '对唱 / 问答', status: '公开媒体', statusClass: 'media', summary: '以问答交替展开的渔歌表演。可在上方演出导览播放，具体方言字词仍需结合原演出核对。', source: '抖音 · 汕之旅国旅', sourceUrl: 'https://v.douyin.com/wSrK5jVFufU/' },
   { id: 'xiancha-video', type: 'media', title: '《擂咸茶》演出', subtitle: '原帖题名：汕尾渔歌《咸茶歌》', theme: '咸茶 / 待客', status: '公开媒体', statusClass: 'media', summary: '提交者称《擂咸茶》，抖音发布页写《咸茶歌》；本页并列记录两个名称，不擅自确定它们是同一首歌的正式异名。', source: '抖音 · 我是安安', sourceUrl: 'https://v.douyin.com/P9SuJlI20VM/' },
   { id: 'foulao', type: 'language', title: '海陆丰福佬话', subtitle: '地方语言资料', theme: '语言关系', status: '来源描述', statusClass: 'described', summary: '地方政府人口语言资料中的分类表述。它用于说明称谓关系，不替具体录音做逐段方言判定。', source: '汕尾市政府 · 人口语言', sourceUrl: 'https://www.shanwei.gov.cn/shanwei/swsq/swfm/rkmzyy/content/post_1280967.html' },
   { id: 'ouboat', type: 'language', title: '瓯船话', subtitle: '地方语言资料', theme: '语言关系', status: '来源描述', statusClass: 'described', summary: '地方资料将瓯船话放在福佬话的关系中说明。具体唱段仍需要结合演唱版本核对。', source: '汕尾市政府 · 人口语言', sourceUrl: 'https://www.shanwei.gov.cn/shanwei/swsq/swfm/rkmzyy/content/post_1280967.html' },
@@ -27,6 +27,7 @@ const typeNames = { all: '全部条目', song: '曲目线索', media: '公开媒
 const listeningEntries = [
   {
     id: 'huanhuan', title: '欢欢喜喜来汕尾', group: '城市迎宾 · 舞台改编', status: '舞台改编',
+    video: 'assets/videos/huanhuan-xi-xi-lai-shanwei-hq.mp4', poster: 'assets/posters/huanhuan.png',
     sourceUrl: 'https://v.douyin.com/E1XUPAY7OeA/', publisher: '抖音 · 广东卫视',
     version: '广东卫视发布 · 曾佩欣演唱 · 汕尾渔歌元素与流行节奏融合',
     introduction: '这段演出从迎接客人的对话切入，接着把渔歌唱段、流行节奏和巡游场景连在一起。副歌反复邀请观众来到汕尾；咸茶、本地菜、海边街和二马路等地点与食物，让“汕尾”不只是歌名里的地名，而是可以想象的日常生活。\n\n视频既有歌唱，也有对白和穿插的表演段落。这里展示的是一次面向大众传播的舞台改编，而非某一首传统渔歌的原始演唱。',
@@ -35,6 +36,7 @@ const listeningEntries = [
   },
   {
     id: 'douge', title: '斗歌', group: '问答对唱 · 海上生活', status: '问答对唱',
+    video: 'assets/videos/dou-ge-hq.mp4', poster: 'assets/posters/douge.png',
     sourceUrl: 'https://v.douyin.com/wSrK5jVFufU/', publisher: '抖音 · 汕之旅国旅',
     version: '汕之旅国旅发布 · 以问答交替展开的渔歌表演',
     introduction: '这段《斗歌》以“你知”发问、“我知”回应，演唱者交替接句。前段围绕桅、舵、帆等船上物件展开，中段转向鱼获与满仓，后段又出现船与舵相依、节日喜庆等画面。题目由一方抛出，另一方接住，听众可以顺着问答去认识渔民熟悉的事物。\n\n它不是把一个故事从头唱到尾，而是让知识、机敏与节奏在往返中被听见。视频未提供可核实的演唱者姓名，页面不替他们补写身份。',
@@ -43,6 +45,7 @@ const listeningEntries = [
   },
   {
     id: 'xiancha', title: '擂咸茶', group: '原帖题名《咸茶歌》 · 待客', status: '合唱演出',
+    video: 'assets/videos/lei-xian-cha-hq.mp4', poster: 'assets/posters/xiancha.png',
     sourceUrl: 'https://v.douyin.com/P9SuJlI20VM/', publisher: '抖音 · 我是安安',
     version: '我是安安发布 · 原帖称《咸茶歌》 · 海丰音协合唱团',
     introduction: '视频先用“客人到了没有”的对白引出待客场景，随后唱到擂茶的声响、备茶的食材，以及客人来到家中。中段以一碗、二碗、三碗咸茶层层展开，把敬客、朋友相聚和情意相连放进相似的唱句里；末尾又回到笑声与再来汕尾的邀约。\n\n镜头里的合唱演出把日常待客搬上舞台。原帖题为《咸茶歌》，本站沿用提交者所称《擂咸茶》，并保留原题供读者回查。',
@@ -55,6 +58,7 @@ let activeListeningId = 'huanhuan';
 function selectListeningEntry(id) {
   const entry = listeningEntries.find(candidate => candidate.id === id);
   if (!entry) return;
+  document.getElementById('songVideo')?.pause();
   activeListeningId = id;
   document.getElementById('listenChoices').innerHTML = listeningEntries.map((candidate, index) => `<button type="button" class="listen-choice ${candidate.id === id ? 'active' : ''}" data-listen-id="${candidate.id}" aria-current="${candidate.id === id ? 'true' : 'false'}"><span class="choice-index">0${index + 1}</span><span><strong>${candidate.title}</strong><small>${candidate.group}</small></span><span class="choice-chevron" aria-hidden="true">›</span></button>`).join('');
   document.querySelectorAll('[data-listen-id]').forEach(button => button.addEventListener('click', () => selectListeningEntry(button.dataset.listenId)));
@@ -68,13 +72,16 @@ function selectListeningEntry(id) {
   external.textContent = '查看抖音原帖 ↗';
   const player = document.getElementById('listenPlayer');
   player.replaceChildren();
-  const originalLink = document.createElement('a');
-  originalLink.className = 'source-video-link';
-  originalLink.href = entry.sourceUrl;
-  originalLink.target = '_blank';
-  originalLink.rel = 'noopener noreferrer';
-  originalLink.innerHTML = '<span class="source-video-icon" aria-hidden="true">↗</span><strong>到原发布页观看</strong><small>演出视频由原发布者提供</small>';
-  player.append(originalLink);
+  const video = document.createElement('video');
+  video.id = 'songVideo';
+  video.controls = true;
+  video.preload = 'metadata';
+  video.playsInline = true;
+  video.src = entry.video;
+  video.poster = entry.poster;
+  video.setAttribute('aria-label', `播放《${entry.title}》演出视频`);
+  video.textContent = '浏览器无法播放此视频，请通过下方链接查看原发布页。';
+  player.append(video);
   document.getElementById('listenFacts').innerHTML = entry.facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('');
   document.getElementById('listenIntro').textContent = entry.introduction;
   document.getElementById('listenReview').textContent = entry.review;
